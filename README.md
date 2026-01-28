@@ -1,6 +1,6 @@
 # Web App Starter Template
 
-A modern web application starter with **React 19, Vite, Tailwind, Shadcn** (Frontend) and **Node.js, Express, Prisma, Strava OAuth** (Backend).
+A modern web application starter with **React 19, Vite, Tailwind, Shadcn** (Frontend) and **Node.js, Express, Prisma** (Backend).
 
 ## Project Structure
 
